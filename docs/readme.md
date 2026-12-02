@@ -1,5 +1,14 @@
 # Shooting range - "Makói Lőtér"
 
-## Projekt felelőse: Juhász Adrián
+| Vezeteknév | Keresztnév | Beosztás |
+| :---: | :---: | :---: |
+| Juhász | Adrián | Projektfelelős
+| Szabó | Gergő | Projekttag |
+| Molnár | Géza | Projekttag |
 
-## Projekt tagok: Molnár Géza, Szabó Gergő
+## Használt Programozási nyelvek
+
+- css
+- html
+- bootstrap
+- javascript
