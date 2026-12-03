@@ -11,3 +11,16 @@ fetch("footer.html") // betölti az oldalt
         document.getElementById("js-footer").innerHTML = data;
     })
     .catch(error => console.error("Hiba a menü betöltődésekor!", error));
+
+// Géza része
+
+
+
+
+
+// Adrián része
+
+
+
+
+// Gergő része
