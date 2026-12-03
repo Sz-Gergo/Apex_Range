@@ -16,3 +16,7 @@
 ## Projekt Célja
 
 A weboldal célja, hogy egy modern, letisztult és felhasználóbarát felületen keresztül mutassa be a **Apex Range** kínálatát. Az oldal a biztonságos sportlövészetre, az élménylövészeti csomagokra, valamint a pályabérlésre helyezi a hangsúlyt.
+
+## Mottó
+
+"Ahol a fókusz találkozik a pontossággal."
