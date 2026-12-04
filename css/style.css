@@ -25,7 +25,12 @@
 }
 
 .ja-beljebb-kezdes{
-    padding-left: 20px;
+    padding-top: 20px;
+    padding-left: 40px;
+}
+
+.ja-bg{
+    background-image: linear-gradient(to right, black, gold, gold);
 }
 
 
