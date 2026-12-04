@@ -37,7 +37,7 @@
 
 /* Gergő része */
 .bg-black{
-    background-color: black;
+    background-image: linear-gradient(to right, black, black, gold );
 }
 .logo-size{
     height: 50px;
