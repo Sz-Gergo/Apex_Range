@@ -9,7 +9,24 @@
 
 /* Adrián része */
 
+.ja-gomb-img{
+    width: 30px;
+    height: 30px;
+}
 
+.ja-gomb {
+    padding: 5px;
+    width: 50px;
+    height: 50px;
+}
+
+.ja-kozepre{
+    margin: auto;
+}
+
+.ja-beljebb-kezdes{
+    padding-left: 20px;
+}
 
 
 
