@@ -46,16 +46,55 @@
 
 
 /* Gergő része */
-.bg-black{
+.nav-bg{
     background-image: linear-gradient(to right, black, black, gold );
 }
-.logo-size{
+.nav-logo-size{
     height: 50px;
     width: auto;
 }
 .text-white{
     color: white;
 }
+.vertical-mid{
+    vertical-align: middle;
+}
+.idopont-bg{
+    background-image: url(../img/idopontfoglalasbg.png);
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+.IPF-div{
+    background-color: #1A1B1E;
+    border-radius: 10px;
+    height: 400px;
+    width: auto;
+    border: solid 1px gold;
+    margin: 1% 20% 5% 20%;
+
+}
+@media (max-width: 576px) {
+    .IPF-div{
+        margin-right: none;
+        margin-left:none;
+    }
+}
+.IPF-kuldes{
+    background-color: gold;
+    border-radius: 5px;
+    padding: 5px 5px 5px 5px;
+    border: gold solid 2px;
+}
+.IPF-input{
+    border-radius: 5px;
+    border: 2px solid gray;
+    background-color: #111214;
+    color: white;
+}
+.check-label{
+    margin-top: -10px;
+}
+
 
 
 
