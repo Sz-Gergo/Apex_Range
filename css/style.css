@@ -135,6 +135,19 @@
 .check-label{
     margin-top: -10px;
 }
+.IPF-modal-btn{
+    background-color: gold;
+    margin-top: 50px;
+}
+.IPF-modal-body{
+    background-color: #1A1B1E;
+}
+.IPF-modal-header{
+    background-color: #1A1B1E;
+}
+.IPF-modal-footer{
+    background-color: #1A1B1E;
+}
 
 
 
