@@ -69,15 +69,76 @@
 }
 
 .banner{
-    background-image: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url(../img/banner.jpg);
+    background-image: url(../img/banner.jpg);
     background-size: cover;
     background-position: center;
     background-repeat: no-repeat;
     width: 100%;
-    height: 80vh; 
+    height: 650px; 
     min-height: 500px;
 }
 
+.banner-div{
+    background-color: rgba(0, 0, 0, 0.5);
+    max-width: 800px;
+    width: 90%;
+    margin: auto;
+    border-radius: 10px;
+}
+
+.banner-h1{
+    background-color: rgba(0, 0, 0, 0.5);
+    max-width: 500px;
+    width: 90%;
+    margin: auto;
+    border-radius: 10px;
+}
+
+.banner-rolunk{
+    background-color: rgba(0, 0, 0, 0.5);
+    max-width: 200px;
+    width: 90%;
+    margin: auto;
+    border-radius: 10px;
+}
+
+.border-pont{
+    border-left: dotted white;
+    border-right: dotted white;
+}
+
+.gomb-szg{
+    background-color: gold;
+    border-radius: 5px;
+    padding: 5px 5px 5px 5px;
+    border: gold solid 2px;
+}
+
+.gomb-szg:hover {
+    box-shadow: 0px 5px 15px gold;
+}
+
+.ja-card{
+    background-color: #2c3034;
+    color: white;
+    box-shadow: 0px 5px 15px gold;
+    transition: 0.3s;
+}
+
+.ja-card:hover{
+    transform: translateY(-10px);
+}
+
+.rolunk-sav{
+    background-color: black;
+    border-top: 2px solid gold;
+    border-bottom: 2px solid gold;
+}
+
+.arany{
+    color: gold;
+    font-size: 40px;
+}
 
 
 
