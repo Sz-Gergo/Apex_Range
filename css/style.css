@@ -161,6 +161,22 @@
 .vertical-mid{
     vertical-align: middle;
 }
+.bg-gold{
+    background-color: gold;
+}
+.bg-gold:hover{
+    background-color: #1A1B1E;
+    border: 1px solid gold;
+    color: white;
+}
+.mid{
+    margin: auto;
+}
+.vertical-bot{
+    vertical-align: bottom;
+}
+
+/* Időpontfoglalás */
 .idopont-bg{
     background-image: url(../img/idopontfoglalasbg.png);
     background-repeat: no-repeat;
@@ -211,5 +227,19 @@
 }
 
 
+/* Lőtereink */
 
+.lotereink-main{
+    background-image: url(../img/lotereinkbg.jpeg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+}
+.lotereink-card{
+    background-color: #1A1B1E;
+
+}
+.lotereink-card li{
+    margin: 4px 0px 4px 0px;
+}
 
