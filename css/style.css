@@ -149,7 +149,38 @@
     border-top: 1px solid gold;
 }
 
-/* szolgáltatások */
+
+.bg-szolgaltatasok {
+    background-color: #1b1b1b;
+    min-height: 500px;
+}
+
+.szoveg {
+    padding: 20px;
+}
+
+.szoveg p {
+    color: white;
+    font-size: 17px;
+    line-height: 2;
+    margin-bottom: 18px;
+}
+
+.border-jobb{
+    border-right: 1px dotted white;
+}
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
