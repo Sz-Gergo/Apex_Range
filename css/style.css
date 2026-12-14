@@ -201,16 +201,18 @@
 .IPF-div{
     background-color: #1A1B1E;
     border-radius: 10px;
-    height: 400px;
+    min-height: 400px;
     width: auto;
     border: solid 1px gold;
     margin: 1% 20% 5% 20%;
-
+    padding-bottom: 16px;
 }
-@media (max-width: 576px) {
+@media (max-width: 768px) {
     .IPF-div{
-        margin-right: none;
-        margin-left:none;
+        margin: 1rem 1rem 2rem 1rem;
+    }
+    .IPF-modal-btn{
+        margin-top: 20px;
     }
 }
 .IPF-kuldes{
@@ -232,15 +234,64 @@
     background-color: gold;
     margin-top: 50px;
 }
-.IPF-modal-body{
+.IPF-modal-tartalom {
+    background-color: #1A1B1E;
+    color: white;
+    border: 1px solid gold;
+    border-radius: 12px;
+    box-shadow: 0 12px 35px rgba(0, 0, 0, 0.75);
+}
+
+.IPF-modal-header {
+    background-color: #1A1B1E;
+    border-bottom: 1px solid rgba(255, 215, 0, 0.3);
+}
+
+.IPF-modal-body {
     background-color: #1A1B1E;
 }
-.IPF-modal-header{
+
+.IPF-modal-footer {
     background-color: #1A1B1E;
+    border-top: 1px solid rgba(255, 215, 0, 0.3);
 }
-.IPF-modal-footer{
-    background-color: #1A1B1E;
+
+.IPF-modal-opcio {
+    background-color: #111214;
+    border: 1px solid #34373c;
+    border-radius: 8px;
+    padding: 12px 14px;
+    margin-bottom: 8px;
+    cursor: pointer;
+    transition: border-color 0.2s ease, background-color 0.2s ease, transform 0.15s ease;
 }
+
+.IPF-modal-opcio:hover {
+    border-color: rgba(255, 215, 0, 0.65);
+    background-color: #17191c;
+    transform: translateY(-1px);
+}
+
+.IPF-modal-opcio:has(.IPF-modal-radio:checked) {
+    border: 1.5px solid gold;
+    background-color: rgba(255, 215, 0, 0.08);
+    box-shadow: 0 0 0 1px rgba(255, 215, 0, 0.25);
+}
+
+.IPF-modal-radio {
+    accent-color: gold;
+    cursor: pointer;
+}
+
+.IPF-modal-radio:checked {
+    background-color: gold;
+    border-color: gold;
+}
+
+.IPF-modal-leiras {
+    color: #b0b3b8;
+}
+   
 
 
 /* Lőtereink */
@@ -258,4 +309,3 @@
 .lotereink-card li{
     margin: 4px 0px 4px 0px;
 }
-
