@@ -14,7 +14,7 @@
     <main class="idopont-bg">    
         <h1 class="text-white text-center py-5">Időpont foglalás</h1>
         <div class="container IPF-div text-white">
-            <form name="foglalas">
+            <form name="foglalas" id="foglalas-form">
                 <div class="row g-3">
                     <div class="col-12 col-lg-6">
                         <label for="IPF-nev-input" class="mt-2">Név</label><br>
@@ -43,7 +43,7 @@
                     </div>
                     <div class="col-12 col-lg-6">
                         <label for="ido1" class="mt-2">Idősáv</label><br>
-                        <select name="ido1" id="ido1">
+                        <select name="ido1" id="ido1" class="IPF-select">
                             <option value="8">8:00</option>
                             <option value="9">9:00</option>
                             <option value="10">10:00</option>
@@ -55,7 +55,7 @@
                             <option value="16">16:00</option>
                             <option value="17">17:00</option>
                         </select>
-                        <select name="ido2" id="ido2">
+                        <select name="ido2" id="ido2" class="IPF-select">
                             <option value="9">9:00</option>
                             <option value="10">10:00</option>
                             <option value="11">11:00</option>
@@ -70,8 +70,10 @@
                     </div>
                 </div>
                 <div class="row mt-3">
-                    <div class="col-12 col-md-6 text-center text-md-start">
-                        <button type="button" class="btn IPF-modal-btn" data-bs-toggle="modal" data-bs-target="#IPF-modal">Helyszín választása</button>
+                    <div class="col-12 d-flex flex-wrap align-items-center justify-content-center justify-content-md-start gap-2">
+                        <button type="button" class="btn IPF-modal-btn mt-0" data-bs-toggle="modal" data-bs-target="#IPF-modal">Helyszín választása</button>
+                        <span id="kivalasztott-loter-szoveg" class="IPF-loter-jelzo text-secondary">Még nincs kiválasztva</span>
+                        <input type="hidden" name="loter" id="kivalasztott-loter-input">
                     </div>
                 </div>
             </form>
@@ -139,7 +141,7 @@
       </div>
       <div class="modal-footer IPF-modal-footer">
         <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Bezárás</button>
-        <button type="button" id="IPF-modal-mentes" class="btn bg-gold" data-bs-dismiss="modal">Mentés és bezárás</button>
+        <button type="button" id="IPF-modal-mentes" class="btn bg-gold" data-bs-dismiss="modal" onclick="IPFmodalmentes()">Mentés és bezárás</button>
       </div>
     </div>
   </div>
