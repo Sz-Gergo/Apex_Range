@@ -1,13 +1,16 @@
 <!DOCTYPE html>
 <html lang="hu">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Makói Lőtér</title>
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-yEPZ7jP9S0QKiUQ0m3jjsO4ProIW7wvR9gXkI7JOGa2XVsw53Yke2bsdkBbjmmiX" crossorigin="anonymous">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-yEPZ7jP9S0QKiUQ0m3jjsO4ProIW7wvR9gXkI7JOGa2XVsw53Yke2bsdkBbjmmiX" crossorigin="anonymous">
     <link rel="stylesheet" href="../css/style.css">
 </head>
-<body>
+
+<body class="bg-dark">
 
     <header id="js-navbar"></header>
 
@@ -16,26 +19,130 @@
             <br>
             <h1 class="text-white p-4 banner-h1"><b>Apex Shooting Range</b></h1>
             <br>
-            
+
             <div class="col text-center p-5 text-white banner-div">
                 <h2>Élménylövészet és professzionális lőtér minden szinten.</h2>
                 <p class="fs-4"><b>"Ahol a fókusz találkozik a pontossággal."</b></p>
                 <br>
                 <a href="idopont.html"><button class="gomb-szg mb-2">Foglaljon időpontot</button></a>
             </div>
-            
+
         </div>
+        <br>
+        <h2 class="text-white p-4 text-center"><b>Díjak és elismerések</b></h2>
+
+        <div class="container mt-5 mb-5">
+            <div class="row text-center">
+                <div class="col-md-4 d-flex justify-content-center mb-4">
+                    <div class="card ja-card" style="width: 18rem;">
+                        <img src="../img/dij-az-ev-lotere.jpeg" alt="Az év lőtere 2025" title="Az év lőtere 2025"
+                            data-bs-toggle="modal" data-bs-target="#ev-lotere" class="rounded">
+                        <div class="card-body">
+                            <h5 class="card-title">Év Lőtere 2025</h5>
+                            <p class="card-text">A Magyar Sportlövő Szövetség elismerése a kiváló infrastruktúráért.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4 d-flex justify-content-center mb-4">
+                    <div class="card ja-card" style="width: 18rem;">
+                        <img src="../img/dij-biztonsag.jpeg" alt="Kiváló Biztonsági Minősítés"
+                            title="Kiváló Biztonsági Minősítés" data-bs-toggle="modal" data-bs-target="#biztonsag"
+                            class="rounded">
+                        <div class="card-body">
+                            <h5 class="card-title">Kiváló Biztonsági Minősítés</h5>
+                            <p class="card-text"><b>100%-os</b> balesetmentes működés és kiemelt instruktori</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4 d-flex justify-content-center mb-4">
+                    <div class="card ja-card" style="width: 18rem;">
+                        <img src="../img/dij-kedvenc.jpeg" alt="Látogatók Kedvence" title="Látogatók Kedvence"
+                            data-bs-toggle="modal" data-bs-target="#latogatok" class="rounded">
+                        <div class="card-body">
+                            <h5 class="card-title">Látogatók Kedvence</h5>
+                            <p class="card-text"><b>4.9/5-ös</b> értékelés több mint <u>500 vendég visszajelzése
+                                    alapján.</u></p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- modal ablakok -->
+
+        <div class="modal" tabindex="-1" id="ev-lotere">
+            <div class="modal-dialog modal-xxl ja-card rounded btn-close-white">
+                <div class="modal-content bg-dark">
+                    <div class="modal-header ja-modal-header">
+                        <h5 class="modal-title">Év Lőtere 2025 - Elismerés</h5>
+                        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                    </div>
+                    <div class="modal-body">
+                        <img src="../img/dij-az-ev-lotere.jpeg" alt="Az év lőtere 2025" title="Az év lőtere 2025"
+                            class="img-fluid rounded">
+                    </div>
+                    <div class="modal-footer ja-modal-footer">
+                        <button type="button" class="gomb-szg mb-2" data-bs-dismiss="modal">Bezárás</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="modal" tabindex="-1" id="biztonsag">
+            <div class="modal-dialog modal-xxl ja-card rounded btn-close-white">
+                <div class="modal-content bg-dark">
+                    <div class="modal-header ja-modal-header">
+                        <h5 class="modal-title">Év Lőtere 2025 - Elismerés</h5>
+                        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                    </div>
+                    <div class="modal-body">
+                        <img src="../img/dij-biztonsag.jpeg" alt="Kiváló Biztonsági Minősítés"
+                            title="Kiváló Biztonsági Minősítés" class="img-fluid rounded">
+                    </div>
+                    <div class="modal-footer ja-modal-footer">
+                        <button type="button" class="gomb-szg mb-2" data-bs-dismiss="modal">Bezárás</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="modal" tabindex="-1" id="latogatok">
+            <div class="modal-dialog modal-xxl ja-card rounded btn-close-white">
+                <div class="modal-content bg-dark">
+                    <div class="modal-header ja-modal-header">
+                        <h5 class="modal-title">Év Lőtere 2025 - Elismerés</h5>
+                        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                    </div>
+                    <div class="modal-body">
+                        <img src="../img/dij-kedvenc.jpeg" alt="Látogatók Kedvence" title="Látogatók Kedvence"
+                            class="img-fluid rounded">
+                    </div>
+                    <div class="modal-footer ja-modal-footer">
+                        <button type="button" class="gomb-szg mb-2" data-bs-dismiss="modal">Bezárás</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+
         
-            
-                
+        
+        
+
+
+
+
     </main>
 
 
 
     <footer id="js-footer"></footer>
-    
+
     <script src="../js/app.js"></script>
-    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js" integrity="sha384-WyOxWvTyr1QaMPfiPJSv76iReVthorl5uWlFtZPyK0IEB0hGzo9y5Bp9mYanr8Bu" crossorigin="anonymous"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-WyOxWvTyr1QaMPfiPJSv76iReVthorl5uWlFtZPyK0IEB0hGzo9y5Bp9mYanr8Bu"
+        crossorigin="anonymous"></script>
 
 </body>
+
 </html>

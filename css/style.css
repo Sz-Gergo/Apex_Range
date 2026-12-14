@@ -23,6 +23,12 @@
     padding: 5px;
     width: 50px;
     height: 50px;
+    border: 1px solid #d4af37;
+    border-radius: 50%;
+}
+
+.ja-gomb:hover{
+    background-color: white;
 }
 
 .ja-kozepre{
@@ -35,37 +41,32 @@
 }
 
 .ja-bg{
-    background-image: linear-gradient(to right, black, gold, gold);
+    background-image: linear-gradient(to right, black, gold, black);
 }
 
-.list-telefon {
-  list-style: none; 
-  background-image: url(../img/telefon-logo.png); 
-  background-repeat: no-repeat; 
-  background-position: left center; 
-  background-size: 16px 16px;
-  padding-left: 24px;
-  margin-left: -24px;
+
+.list-telefon, .list-email, .list-pin {
+    list-style: none;
+    background-repeat: no-repeat;
+    background-position: left center;
+    background-size: 16px 16px;
+    padding-left: 26px;
 }
 
-.list-email {
-  list-style: none; 
-  background-image: url(../img/email-logo.png); 
-  background-repeat: no-repeat; 
-  background-position: left center; 
-  background-size: 16px 16px;
-  padding-left: 24px;
-  margin-left: -24px;
+.list-telefon { background-image: url(../img/telefon-logo.png); }
+.list-email { background-image: url(../img/email-logo.png); }
+.list-pin { background-image: url(../img/pin-logo.png); }
+
+.footer-link a {
+    color: white;
+    text-decoration: none;
 }
 
-.list-pin {
-  list-style: none; 
-  background-image: url(../img/pin-logo.png); 
-  background-repeat: no-repeat; 
-  background-position: left center; 
-  background-size: 16px 16px;
-  padding-left: 24px;
-  margin-left: -24px;
+.footer-link a:hover {
+    color: gold;
+}
+.ja-vonal {
+    border-color: black;
 }
 
 .banner{
@@ -139,6 +140,21 @@
     color: gold;
     font-size: 40px;
 }
+
+.ja-modal-header {
+    border-bottom: 1px solid gold;
+}
+
+.ja-modal-footer {
+    border-top: 1px solid gold;
+}
+
+/* szolgáltatások */
+
+
+
+
+
 
 
 
