@@ -6,6 +6,18 @@
     margin-bottom: 25px;
 }
 
+.fegyverekbg{
+    background-image: url(../img/fegyverek.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+.eventekbg{
+    background-image: url(../img/Eventek.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
 
 
 
