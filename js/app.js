@@ -43,3 +43,15 @@ function IPFmodalmentes() {
         inputElem.value = "";
     }
 }
+
+function NavActive(oldalnev){
+    const oldal = document.getElementById(oldalnev);
+    if (oldal){
+        oldal.classList.add("NavbarActive")
+    }
+    else{
+        console.log("Baj van")
+        console.log(oldalnev)
+        console.log(oldal)
+    }
+}

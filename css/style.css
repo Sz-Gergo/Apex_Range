@@ -362,3 +362,10 @@
 .lotereink-card li{
     margin: 4px 0px 4px 0px;
 }
+.NavbarActive{
+    padding: 5px 5px 5px 5px;
+    background-color: gold;
+    color: black !important;
+    border-radius: 5px;
+    
+}
