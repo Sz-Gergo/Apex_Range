@@ -21,6 +21,49 @@ fetch("footer.html") // betölti az oldalt
 // Adrián része
 
 
+function udvozles(){
+const ora = new Date().getHours();
+const udvozles = document.getElementById("udvozles");
+
+if (ora < 10) 
+{
+    udvozles.textContent = "Jó reggelt kívánunk!"
+} 
+else if (ora < 18) 
+{
+    udvozles.textContent = "Jó napot kívánunk!"
+} else 
+{
+    udvozles.textContent = "Jó estét kívánunk!"
+}
+}
+
+
+function napok() {
+
+    const datum = new Date();
+
+    const ev = datum.getFullYear();
+    const honap = datum.getMonth() + 1;
+    const nap = datum.getDate();
+
+    const ido = document.getElementById("ido");
+
+    let napok = 24 - nap;
+
+    console.log(napok);
+
+    if (honap == 12 && nap <= 24) {
+        ido.textContent = `Már csak ${napok} nap van hátra a leárazásból.`;
+    }
+
+};
+
+
+
+
+
+
 
 
 // Gergő része

@@ -20,3 +20,10 @@ A weboldal célja, hogy egy modern, letisztult és felhasználóbarát felülete
 ## Mottó
 
 "Ahol a fókusz találkozik a pontossággal."
+
+## Források:
+
+- [Bootstrap](https://getbootstrap.com/)
+- [ChatGPT](https://chatgpt.com/) - kép/szöveggenerálás
+- [Gemini](https://gemini.google.com/app?hl=hu) - kép/szöveggenerálás
+- [pixabay](https://pixabay.com/) - kép
