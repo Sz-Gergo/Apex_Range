@@ -358,6 +358,10 @@
 .IPF-modal-leiras {
     color: #b0b3b8;
 }
+.IPF-kuldes{
+    padding: 6px 6px 6px 6px;
+    border-radius: 4px;
+}
 
 /* Lőtereink */
 .lotereink-main{

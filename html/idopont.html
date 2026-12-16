@@ -79,7 +79,7 @@
             </form>
         </div>
         <div class="text-center">
-            <button type="button" class="IPF-kuldes mb-5" onclick="IPFidocsekk()">Foglalás leadása</button>
+            <button type="button" class="IPF-kuldes mb-5" data-bs-toggle="modal" data-bs-target="#IPF-osszesites" onclick="IPFmezocsekk()">Összesítés</button>
         </div>
     </main>
 
@@ -140,12 +140,30 @@
         </div>
       </div>
       <div class="modal-footer IPF-modal-footer">
-        <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Bezárás</button>
         <button type="button" id="IPF-modal-mentes" class="btn bg-gold" data-bs-dismiss="modal" onclick="IPFmodalmentes()">Mentés és bezárás</button>
       </div>
     </div>
   </div>
 </div>
+
+
+<div class="modal fade" id="IPF-osszesites" tabindex="-1" aria-labelledby="IPFosszesitesLabel" aria-hidden="true">
+  <div class="modal-dialog">
+    <div class="modal-content IPF-modal-tartalom">
+      <div class="modal-header IPF-modal-header">
+        <h1 class="modal-title fs-5" id="IPF-osszesites-title">Hiba történt</h1>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+      </div>
+      <div class="modal-body IPF-modal-body" id="IPF-osszesites-body">
+        ...
+      </div>
+      <div class="modal-footer IPF-modal-footer" id="IPF-osszesites-footer">
+        <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Vissza</button>
+      </div>
+    </div>
+  </div>
+</div>
+
 
     <footer id="js-footer"></footer>
     
