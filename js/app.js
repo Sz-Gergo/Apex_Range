@@ -55,3 +55,34 @@ function NavActive(oldalnev){
         console.log(oldal)
     }
 }
+
+
+function IPFidocsekk(){
+    const valasz1 = document.getElementById("ido1")
+    let ido1 = Number(valasz1.value)
+    
+    const valasz2 = document.getElementById("ido2")
+    let ido2 = Number(valasz2.value)
+    if (ido1 && ido2){
+        if (ido1 > ido2){
+            alert("Hibás idősáv: a kezdés nem lehet a befejezés után!")
+                        console.log(`ido1 ${ido1}`)
+            console.log(`ido2 ${ido2}`)
+        }
+        else if (ido1 == ido2){
+            alert("Hibás idősáv: A kezdési és a befejezési időpont nem egyezhet!")
+        }
+        else{
+            alert("Foglalását mentettük!")
+                        console.log(`ido1 ${ido1}`)
+            console.log(`ido2 ${ido2}`)
+
+        }
+    }
+    else{
+        console.log("error")
+    }
+
+
+    
+}
