@@ -343,7 +343,7 @@
     transform: translateY(-1px);
 }
 .IPF-modal-opcio:has(.IPF-modal-radio:checked) {
-    border: 1.5px solid gold;
+    border: 1px solid gold;
     background-color: rgba(255, 215, 0, 0.08);
     box-shadow: 0 0 0 1px rgba(255, 215, 0, 0.25);
 }

@@ -87,22 +87,12 @@ function IPFmodalmentes() {
     }
 }
 
-function NavActive(oldalnev){
-    const oldal = document.getElementById(oldalnev);
-    if (oldal){
-        oldal.classList.add("NavbarActive")
-    }
-    else{
-        console.log("Baj van")
-        console.log(oldalnev)
-        console.log(oldal)
-    }
-}
 
-
-function IPFidocsekk(){
-    let jo = 3
+function IPFidocsekk(ido1, ido2){
+    console.log("IPFidocsekk kapta:", ido1, ido2, typeof ido1, typeof ido2);
+    let jo = 1
     if (ido1 && ido2){
+        console.log(ido1, ido2, typeof(ido1), typeof(ido2))
         if (ido1 > ido2){
             jo = 1
         }
@@ -110,7 +100,7 @@ function IPFidocsekk(){
             jo = 2
         }
         else{
-         jo = 3
+            jo = 3
 
         }
     }
@@ -127,44 +117,73 @@ function IPFmezocsekk(){
     const telefonszam = urlap.telefonszam.value
     const SMS =  urlap.ertesites
     const datum = urlap.datum.value
-    const ido1 = urlap.ido1.value
-    const ido2 = urlap.ido2.value
+    const ido1 = Number(urlap.ido1.value)
+    const ido2 = Number(urlap.ido2.value)
     const loter = document.querySelector('input[name="loterValasztas"]:checked')
     const modal = document.getElementById("IPF-osszesites")
     const modaltitle = document.getElementById("IPF-osszesites-title")
     const modalbody = document.getElementById("IPF-osszesites-body")
     const modalfooter = document.getElementById("IPF-osszesites-footer")
-    idovalid = IPFidocsekk()
+    let idovalid = IPFidocsekk(ido1, ido2)
 
     if (nev == ""){
+        modaltitle.textContent = "Hiba történt"
         modalbody.innerHTML = "Kérjük adja meg a nevét a foglaláshoz!"
+        modalfooter.innerHTML = `<button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Vissza</button>`
     }
     else if (email == ""){
-        modalbody.innerHTML = "Kérjük adjon meg az email címét a foglaláshoz!"
+        modaltitle.textContent = "Hiba történt"
+        modalbody.innerHTML = "Kérjük adja meg az email címét a foglaláshoz!"
+        modalfooter.innerHTML = `<button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Vissza</button>`
     }
     else if (telefonszam == ""){
+        modaltitle.textContent = "Hiba történt"
         modalbody.innerHTML = "Kérjük adja meg a telefonszámát a foglaláshoz!"
+        modalfooter.innerHTML = `<button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Vissza</button>`
     }
     else if (datum == ""){
+        modaltitle.textContent = "Hiba történt"
         modalbody.innerHTML = "Kérjük adjon meg egy dátumot a foglaláshoz!"
+        modalfooter.innerHTML = `<button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Vissza</button>`
     }
-    else if (loter.value == null){
+    else if (!loter){
+        modaltitle.textContent = "Hiba történt"
         modalbody.innerHTML = "Kérjük válasszon lőteret a foglaláshoz!"
+        modalfooter.innerHTML = `<button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Vissza</button>`
     }
     else if (idovalid == 1){
+        modaltitle.textContent = "Hiba történt"
         modalbody.innerHTML = "Hibás idősáv: A kezdési időpont nem lehet a befejezési időpont után!"
+        modalfooter.innerHTML = `<button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Vissza</button>`
     }
     else if (idovalid == 2){
+        modaltitle.textContent = "Hiba történt"
         modalbody.innerHTML = "Hibás idősáv: A kezdési és a befejezési időpont nem egyezhet!"
+        modalfooter.innerHTML = `<button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Vissza</button>`
     }
     else{
         modaltitle.textContent = "Összesítés"
-        modalbody.innerHTML = `Név: ${nev}<br>Email cím: ${email}<br>Telefonszám: ${telefonszam}<br>Dátum: ${datum}<br>Kezdési időpont: ${ido1}:00<br>Befejezési időpont: ${ido2}:00<br>Helyszín: ${loter.value}`
-        modalfooter.innerHTML = '<button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Vissza</button><button type="submit" class="bg-gold IPF-kuldes">Küldés</button>'
+        modalbody.innerHTML = `<b>Név:</b> ${nev}<br><b>Email cím:</b> ${email}<br><b>Telefonszám:</b> ${telefonszam}<br><b>Dátum:</b> ${datum}<br><b>Kezdési időpont:</b> ${ido1}:00<br><b>Befejezési időpont:</b> ${ido2}:00<br><b>Helyszín:</b> ${loter.value}`
+        modalfooter.innerHTML = '<button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Vissza</button><button type="submit" class="bg-gold IPF-kuldes" onclick="IPFfoglalaskuldes()">Küldés</button>'
     }
 
     let modalEl = document.getElementById('IPF-osszesites');
     let modalmodal = bootstrap.Modal.getOrCreateInstance(modalEl);
-    modalmodal.toggle(); // Opens if closed, closes if open
+    modalmodal.show(); // Opens if closed, closes if open
+}
+
+function IPFfoglalaskuldes() {
+    const modaltitle = document.getElementById("IPF-osszesites-title")
+    const modalbody = document.getElementById("IPF-osszesites-body")
+    const modalfooter = document.getElementById("IPF-osszesites-footer")
+    const kod = "APX-" + Math.floor(1000 + Math.random() * 9000)
+
+    modaltitle.textContent = "Foglalás rögzítve"
+    modalbody.innerHTML = `Sikeres foglalás!<br><b>Foglalási azonosító:</b> ${kod}<br>A visszaigazolást hamarosan küldjük a megadott elérhetőségekre.</span>`
+    modalfooter.innerHTML = `<button type="button" class="bg-gold IPF-kuldes" data-bs-dismiss="modal">Bezárás</button>`
+
+    document.getElementById("foglalas-form").reset();
+    document.getElementById("kivalasztott-loter-szoveg").textContent = "Még nincs kiválasztva"
+    document.getElementById("kivalasztott-loter-input").value = ""
 }
     
